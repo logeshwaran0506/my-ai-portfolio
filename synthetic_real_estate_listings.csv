@@ -1,0 +1,31 @@
+listing_id,property_type,city,locality,price_inr,bedrooms,bathrooms,area_sqft,furnishing,parking_spaces,amenities,property_age_years,floor_number,total_floors,facing,availability_status,price_per_sqft_inr,data_note
+RE001,Apartment,Chennai,Sholinganallur,7200000,2,2,1050,Semi-Furnished,1,Lift;Gym;Swimming Pool;24x7 Security,5,3,14,East,Ready to Move,6857,Synthetic sample data; not a real property listing
+RE002,Apartment,Chennai,Medavakkam,5850000,2,2,980,Unfurnished,1,Lift;Covered Parking;Power Backup,3,2,10,North,Ready to Move,5969,Synthetic sample data; not a real property listing
+RE003,Villa,Chennai,Tambaram,12500000,4,3,2200,Fully Furnished,2,Garden;Private Terrace;Security,2,0,2,South,Ready to Move,5682,Synthetic sample data; not a real property listing
+RE004,Independent House,Chennai,Velachery,9800000,3,2,1650,Semi-Furnished,1,Car Parking;Water Supply;Terrace,8,0,2,West,Ready to Move,5939,Synthetic sample data; not a real property listing
+RE005,Apartment,Chennai,Perungudi,8900000,3,3,1450,Semi-Furnished,1,Lift;Gym;CCTV;Children's Play Area,4,8,16,East,Under Construction,6138,Synthetic sample data; not a real property listing
+RE006,Plot,Chennai,Guduvanchery,4200000,0,0,1200,Not Applicable,0,Gated Community;Road Access,0,0,0,North,Ready for Registration,3500,Synthetic sample data; not a real property listing
+RE007,Apartment,Coimbatore,Saravanampatti,6400000,2,2,1120,Fully Furnished,1,Lift;Gym;Clubhouse;Security,2,5,12,North-East,Ready to Move,5714,Synthetic sample data; not a real property listing
+RE008,Independent House,Coimbatore,RS Puram,14500000,4,3,2400,Semi-Furnished,2,Garden;Covered Parking;Terrace,10,0,2,East,Ready to Move,6042,Synthetic sample data; not a real property listing
+RE009,Apartment,Coimbatore,Peelamedu,5100000,2,2,950,Unfurnished,1,Lift;Power Backup;CCTV,6,4,9,South,Ready to Move,5368,Synthetic sample data; not a real property listing
+RE010,Villa,Coimbatore,Vadavalli,11800000,3,3,2050,Semi-Furnished,2,Private Garden;Clubhouse;Security,1,0,2,West,Under Construction,5756,Synthetic sample data; not a real property listing
+RE011,Apartment,Bengaluru,Whitefield,11200000,3,2,1380,Semi-Furnished,1,Lift;Gym;Swimming Pool;Clubhouse,3,12,22,East,Ready to Move,8116,Synthetic sample data; not a real property listing
+RE012,Apartment,Bengaluru,Electronic City,6800000,2,2,1080,Unfurnished,1,Lift;Security;Power Backup;Play Area,7,6,15,North,Ready to Move,6296,Synthetic sample data; not a real property listing
+RE013,Villa,Bengaluru,Sarjapur Road,18500000,4,4,2850,Fully Furnished,2,Garden;Private Pool;Clubhouse;Security,2,0,2,North-East,Ready to Move,6491,Synthetic sample data; not a real property listing
+RE014,Independent House,Bengaluru,Yelahanka,9200000,3,2,1720,Semi-Furnished,1,Terrace;Car Parking;Water Supply,9,0,2,South,Ready to Move,5349,Synthetic sample data; not a real property listing
+RE015,Plot,Bengaluru,Devanahalli,5600000,0,0,1500,Not Applicable,0,Gated Community;Street Lighting,0,0,0,West,Ready for Registration,3733,Synthetic sample data; not a real property listing
+RE016,Apartment,Hyderabad,Kondapur,9500000,3,3,1500,Semi-Furnished,1,Lift;Gym;Pool;Security;Power Backup,4,9,18,East,Ready to Move,6333,Synthetic sample data; not a real property listing
+RE017,Apartment,Hyderabad,Miyapur,6200000,2,2,1100,Unfurnished,1,Lift;CCTV;Children's Play Area,2,3,12,North,Under Construction,5636,Synthetic sample data; not a real property listing
+RE018,Independent House,Hyderabad,Kompally,10800000,3,3,1900,Semi-Furnished,2,Garden;Terrace;Covered Parking,5,0,2,South-East,Ready to Move,5684,Synthetic sample data; not a real property listing
+RE019,Villa,Hyderabad,Tellapur,16200000,4,4,2600,Semi-Furnished,2,Clubhouse;Garden;Security;Gym,1,0,2,West,Under Construction,6231,Synthetic sample data; not a real property listing
+RE020,Plot,Hyderabad,Shamshabad,3900000,0,0,1350,Not Applicable,0,Gated Community;Road Access;Water Connection,0,0,0,South,Ready for Registration,2889,Synthetic sample data; not a real property listing
+RE021,Apartment,Pune,Hinjewadi,7600000,2,2,1150,Semi-Furnished,1,Lift;Gym;Security;Power Backup,3,7,16,East,Ready to Move,6609,Synthetic sample data; not a real property listing
+RE022,Apartment,Pune,Wakad,10400000,3,3,1420,Fully Furnished,1,Pool;Clubhouse;Lift;CCTV,2,10,20,North,Ready to Move,7324,Synthetic sample data; not a real property listing
+RE023,Independent House,Pune,Kothrud,15800000,4,3,2300,Semi-Furnished,2,Garden;Terrace;Covered Parking,12,0,2,West,Ready to Move,6870,Synthetic sample data; not a real property listing
+RE024,Villa,Pune,Lonavala,21000000,4,4,3100,Fully Furnished,3,Private Garden;Private Pool;Balcony,1,0,2,South-East,Ready to Move,6774,Synthetic sample data; not a real property listing
+RE025,Apartment,Mumbai,Thane West,13500000,2,2,900,Unfurnished,1,Lift;Gym;Pool;Security,5,18,30,East,Ready to Move,15000,Synthetic sample data; not a real property listing
+RE026,Apartment,Mumbai,Andheri East,18500000,3,2,1180,Semi-Furnished,1,Lift;CCTV;Power Backup;Parking,8,11,24,North,Ready to Move,15678,Synthetic sample data; not a real property listing
+RE027,Independent House,Madurai,Anna Nagar,7800000,3,2,1800,Semi-Furnished,1,Car Parking;Terrace;Water Supply,6,0,2,East,Ready to Move,4333,Synthetic sample data; not a real property listing
+RE028,Apartment,Madurai,KK Nagar,4600000,2,2,1020,Unfurnished,1,Lift;CCTV;Power Backup,2,2,8,South,Under Construction,4510,Synthetic sample data; not a real property listing
+RE029,Villa,Mysuru,Vijayanagar,9800000,3,3,1950,Fully Furnished,2,Garden;Clubhouse;Security,3,0,2,North,Ready to Move,5026,Synthetic sample data; not a real property listing
+RE030,Plot,Mysuru,Hootagalli,3100000,0,0,1200,Not Applicable,0,Gated Community;Road Access,0,0,0,North-West,Ready for Registration,2583,Synthetic sample data; not a real property listing
